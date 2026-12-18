@@ -18,3 +18,18 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## Support
 
 For support, contact support@pondmobile.com
+
+## Adding a new customer ABC:
+
+1) Create a file structure for the customer
+  - /CDR/custom/ABC
+
+2) Create a cdr_copy job for the customer:
+  - copy task.env.example to the ABC.env in the /PondCDRSuite/cdr_copy/config directory
+
+3) Create a cdr_sync job for the customer:
+  - copy client_example.env.example to the ABC.env in the /PondCDRSuite/cdr_copy/config directory
+
+4) Create a cronjob for the pipeline in the /etc/cron.d/ folder 
+
+
