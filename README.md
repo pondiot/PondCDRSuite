@@ -28,7 +28,7 @@ For support, contact support@pondmobile.com
   - copy task.env.example to the ABC.env in the /PondCDRSuite/cdr_copy/config directory
 
 3) Create a cdr_sync job for the customer:
-  - copy client_example.env.example to the ABC.env in the /PondCDRSuite/cdr_copy/config directory
+  - copy client_example.env.example to the ABC.env in the /PondCDRSuite/cdr_sync/config directory
 
 4) Create a cronjob for the pipeline in the /etc/cron.d/ folder 
 
